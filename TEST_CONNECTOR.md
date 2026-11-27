@@ -1,0 +1,1 @@
+curl -X POST http://127.0.0.1/idesa/api/connector.php -H "X-API-Key: opensid-kepek-key-001" -H "Content-Type: application/json" -d "{\"nik\":\"3403121508980010\",\"no_kk\":\"3403121508980000\",\"nama\":\"Warga Uji\",\"sex\":1,\"tanggallahir\":\"1995-05-05\",\"alamat_sekarang\":\"RT 02 RW 01\"}"
